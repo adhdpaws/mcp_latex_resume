@@ -1,0 +1,114 @@
+\documentclass[9pt]{developercv}
+\usepackage{array}
+\usepackage{ragged2e}
+\newcolumntype{P}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+
+\usepackage{multicol}
+\setlength{\columnsep}{0mm}
+\usepackage{tabularx}
+
+\makeatletter
+\renewenvironment{entrylist}{%
+  \par\begin{longtable}{@{}l P{0.85\textwidth}@{}}%
+}{%
+  \end{longtable}\par
+}
+\makeatother
+
+\begin{document}
+
+% ========== TITLE AND CONTACT ==========
+\begin{center}
+  {\fontsize{16}{20}\textcolor{black}{\textbf{\MakeUppercase{@= name | escape_latex =@}}}}\\[6pt]
+  @= contact.location | escape_latex =@\hspace{2mm}|\hspace{2mm}
+  \href{mailto:@= contact.email =@}{@= contact.email =@}\hspace{2mm}|\hspace{2mm}
+  @= contact.phone | escape_latex =@\hspace{2mm}|\hspace{2mm}
+  \href{@= contact.website =@}{jagadeshronanki.com}
+\end{center}
+
+% ========== PROFESSIONAL SUMMARY ==========
+\cvsect{Professional Summary}
+\begin{entrylist}
+  \summaryentry{@= professional_summary | escape_latex =@}
+\end{entrylist}
+
+% ========== EXPERIENCE ==========
+\cvsect{Professional Experience}
+\begin{entrylist}
+@@ for exp in experience @@
+  \experienceentry
+    { @= exp.company | escape_latex =@ }
+    { @= exp.role | escape_latex =@ }
+    { @= exp.start | escape_latex =@ -- @= exp.end | escape_latex =@ }
+    {        
+      @@ for responsibility in exp.responsibilities @@
+        \item @= responsibility | escape_latex =@
+      @@ endfor @@
+    }
+@@ endfor @@
+\end{entrylist}
+
+% ========== TECHNICAL SKILLS ==========
+\cvsect{Skills}
+\begin{entrylist}
+@@ for skill_category in skills_categories @@
+    \skillsentry
+        {@= skill_category.category | escape_latex =@}
+        { @= skill_category.skills | join(', ') | escape_latex =@ }
+@@ endfor @@
+\end{entrylist}
+
+\vspace{6pt}
+
+% ========== PROJECTS ==========
+\cvsect{Projects}
+\begin{entrylist}
+@@ for project in projects @@
+  \projectentry
+    { @= project.title | escape_latex =@ }
+    { @= project.tech_stack | join(', ') | escape_latex =@ }
+    { \href{@= project.link =@}{Link} }
+    { 
+      @@ for description_item in project.description_items @@
+        \item @= description_item | escape_latex =@
+      @@ endfor @@
+    }
+@@ endfor @@
+\end{entrylist}
+
+% ========== EDUCATION ==========
+\cvsect{Education}
+\begin{entrylist}
+@@ for edu in education @@
+  \educationentry
+    { @= edu.institution | escape_latex =@ }
+    { @= edu.start | escape_latex =@ -- @= edu.end | escape_latex =@ }
+    { @= edu.degree | escape_latex =@ }
+    { @= edu.location | escape_latex =@ }
+    { @= edu.cgpa | escape_latex =@ }
+@@ endfor @@
+\end{entrylist}
+
+% ========== ACHIEVEMENTS ==========
+\cvsect{Achievements}
+\begin{entrylist}
+  \achievementsentry{
+  @@ for achievement in achievements @@
+    \item @= achievement | escape_latex =@
+  @@ endfor @@
+  }
+\end{entrylist}
+
+\vspace{6pt}
+
+% ========== CERTIFICATIONS ==========
+\cvsect{Certifications}
+\begin{entrylist}
+@@ for cert in certifications @@
+  \certificationentry
+    { @= cert.name | escape_latex =@ }
+    { \href{@= cert.verify_link =@}{Verify} }
+@@ endfor @@
+\end{entrylist}
+
+\end{document}

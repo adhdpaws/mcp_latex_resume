@@ -1,0 +1,79 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# C extensions
+*.so
+
+# Virtual environments
+.venv/
+.env
+venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Test and coverage reports
+.pytest_cache/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+htmlcov/
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# Pytype
+.pytype/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Misc
+*.env
+*.db
+*.sqlite3
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+
+# Output
+storage/output/
+
+# Profiles
+# (add any other sensitive or large files/folders here)
+
+# VSCode
+.vscode/
+
+# Github
+.github/

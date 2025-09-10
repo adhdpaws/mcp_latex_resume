@@ -1,0 +1,16 @@
+services:
+  latex-mcp:
+    image: jagadeshronanki/latex-resume-renderer:latest
+    environment:
+      - MCP_TRANSPORT=streamable-http
+      - MCP_HOST=0.0.0.0
+      - MCP_PORT=8080
+      - UV_CACHE_DIR=/tmp/uv-cache
+      - UV_NO_CACHE=1
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./storage:/app/storage
+      - /tmp/uv-cache:/tmp/uv-cache
+    restart: unless-stopped
+    user: "0:0"  # Run as root to avoid permission issues

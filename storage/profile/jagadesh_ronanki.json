@@ -1,0 +1,100 @@
+{
+  "name": "Jagadesh Ronanki",
+  "title": "Software Engineer",
+  "contact": {
+    "location": "Andhra Pradesh, IN",
+    "email": "jagadesh.ronanki@gmail.com",
+    "phone": "+919059338702",
+    "website": "https://jagadeshronanki.com"
+  },
+  "professional_summary": "Software Engineer with 1+ years of experience in full-stack development using .NET Core 6/8, Angular 12+, React.js, and Azure cloud services. Proven track record in developing secure APIs, implementing CI/CD pipelines, and building scalable web applications. Experienced in Agile methodologies and cross-functional team collaboration.",
+  "education": [
+    {
+      "start": "2019",
+      "end": "2023",
+      "institution": "Raghu Institute of Technology (A)",
+      "location": "Vizag, Andhra Pradesh",
+      "degree": "Bachelor of Technology in Computer Science Engineering",
+      "cgpa": "9.0/10"
+    }
+  ],
+  "experience": [
+    {
+      "start": "June, 2024",
+      "end": "Present",
+      "role": "Digital Specialist Engineer",
+      "company": "Infosys",
+      "location": "Hyderabad",
+      "responsibilities": [
+        "Developed 3 secure REST APIs with ASP.NET Core Web API, Entity Framework Core, and Azure OAuth 2.0 authentication.",
+        "Architected React.js, angular micro frontends with TypeScript, integrated with .NET Core backend via RESTful APIs.",
+        "Implemented CI/CD pipelines using Azure DevOps, reducing deployment time by 60% with zero-downtime deployments.",
+        "Managed Azure cloud infrastructure including App Services, SQL Databases with RBAC and monitoring solutions."
+      ]
+    }
+  ],
+  "skills_categories": [
+    {
+      "category": "Programming",
+      "skills": ["Microsoft C#", ".NET Core", "SQL", "JavaScript", "OOPS"]
+    },
+    {
+      "category": "Frontend", 
+      "skills": ["Angular 12+", "React.js", "HTML5/CSS3", "TypeScript", "Responsive Web Design"]
+    },
+    {
+      "category": "Backend",
+      "skills": [".NET Core", "Web API", "Entity Framework Core", "REST APIs", "SQL Server"]
+    },
+    {
+      "category": "Cloud",
+      "skills": ["Azure App Service", "Azure Functions", "Azure SQL Database", "Azure Storage Accounts", "IAAS", "PAAS", "SAAS"]
+    },
+    {
+      "category": "DevOps",
+      "skills": ["Azure DevOps", "CI/CD", "Git", "Docker", "Source Control", "Version Management", "Bicep Templates"]
+    },
+    {
+      "category": "Methodologies",
+      "skills": ["Agile", "SCRUM", "Test-Driven Development", "SDLC", "Cloud Architecture"]
+    }
+  ],
+  "projects": [
+    {
+      "tech_stack": ["Framer", "CMS", "Payments Integration"],
+      "title": "Keen Content Studios",
+      "link": "https://keencontentstudios.com/",
+      "description_items": [
+        "Well-designed web application with theme catalogue to meet business requirements",
+        "Developed Content Management System (CMS) with responsive design and payment gateway integration",
+        "Implemented course selling and workshop registration functionality"
+      ]
+    },
+    {
+      "tech_stack": ["React.js", "Solidity", "Smart Contracts"],
+      "title": "E-Governance of Properties",
+      "link": "https://github.com/Jagadesh-Ronanki/PropertyRegistration",
+      "description_items": [
+        "Engineered decentralized real-estate property sales application using blockchain technology",
+        "Developed smart contracts on Ethereum platform for secure property transactions",
+        "Published research paper in International Journal of Advanced Research in Computer Science and Technology (IJARSCT)"
+      ]
+    }
+  ],
+  "achievements": [
+    "Disclosed critical DoS vulnerability in Mastodon's business logic affecting public data - €5000 reward",
+    "Identified and reported Glassdoor mobile app vulnerabilities - received dual bug bounty rewards",
+    "Discovered 6 medium/high severity smart contract vulnerabilities through Code4rena audit contests",
+    "Reported security vulnerability at Infosys affecting 100,000+ employees and received recognition"
+  ],
+  "certifications": [
+    {
+      "name": "Microsoft Azure Fundamentals (AZ-900)",
+      "verify_link": "https://www.linkedin.com/in/jagadesh-ronanki/details/certifications/"
+    },
+    {
+      "name": "Decentralized Finance Course by Duke University",
+      "verify_link": "https://www.linkedin.com/in/jagadesh-ronanki/details/certifications/"
+    }
+  ]
+}
